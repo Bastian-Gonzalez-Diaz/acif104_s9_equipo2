@@ -44,7 +44,7 @@ acif104_s12_equipo2
 │   ├── modelo_xgboost.json           # Clasificador XGBoost en formato nativo
 │   └── requirements.txt              # Dependencias con versiones fijas
 └── docs/
-    ├── acif104_s12_grupo2.pdf     
+    ├── acif104_s12_equipo2.pdf     
     └── capturas/                     # Capturas de la aplicación en funcionamiento
 ```
 
